@@ -1,10 +1,10 @@
 How to do it in Arch:
 
-1. Install some needed packages:
+* Install some needed packages:
 
 `$ pacman -S git linux-headers vorbis-tools`
 
-1. Download and compile:
+* Download and compile:
 
 `$ git clone https://github.com/usrbinnc/netcat-cpi-kernel-module.git`
 
@@ -12,16 +12,16 @@ How to do it in Arch:
 
 `$ make`
 
-1. Load the module:
+* Load the module:
 
 `$ sudo insmod netcat.ko`
 
-1. Set audio device for playback:
+* Set audio device for playback:
 
 `$ sudo nano /etc/libao.conf`
 
 `default_driver=pulse`
 
-1. Listen & enjoy:
+* Listen & enjoy:
 
 `$ ogg123 - < /dev/netcat`

@@ -1,4 +1,4 @@
-### How to do it in Arch
+--- How to do it in Arch ---
 
 Install some needed packages:
 

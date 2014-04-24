@@ -4,7 +4,7 @@ Install some needed packages:
 
 `$ pacman -S git linux-headers vorbis-tools`
 
-* Download and compile:
+Download and compile:
 
 `$ git clone https://github.com/usrbinnc/netcat-cpi-kernel-module.git`
 
@@ -12,16 +12,16 @@ Install some needed packages:
 
 `$ make`
 
-* Load the module:
+Load the module:
 
 `$ sudo insmod netcat.ko`
 
-* Set audio device for playback:
+Set audio device for playback:
 
 `$ sudo nano /etc/libao.conf`
 
 `default_driver=pulse`
 
-* Listen & enjoy:
+Listen & enjoy:
 
 `$ ogg123 - < /dev/netcat`

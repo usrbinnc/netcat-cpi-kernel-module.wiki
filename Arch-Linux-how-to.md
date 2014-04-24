@@ -13,7 +13,7 @@ How to do it in Arch:
 
 4. Set audio device for playback:  
 `$ sudo nano /etc/libao.conf`  
-Write:  
+Replace contents with:  
 `default_driver=pulse`
 
 5. Listen & enjoy:  

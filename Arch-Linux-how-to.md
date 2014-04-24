@@ -8,16 +8,12 @@ Download and compile:
 `$ cd netcat-cpi-kernel-module`  
 `$ make`
 
-Load the module:
+Load the module:  
+`$ sudo insmod netcat.ko`  
 
-`$ sudo insmod netcat.ko`
-
-Set audio device for playback:
-
-`$ sudo nano /etc/libao.conf`
-
+Set audio device for playback:  
+`$ sudo nano /etc/libao.conf`  
 `default_driver=pulse`
 
-Listen & enjoy:
-
+Listen & enjoy:  
 `$ ogg123 - < /dev/netcat`

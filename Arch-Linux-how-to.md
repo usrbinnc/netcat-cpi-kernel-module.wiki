@@ -13,7 +13,8 @@ How to do it in Arch:
 
 4. Set audio device for playback:  
 `$ sudo nano /etc/libao.conf`  
-Write: `default_driver=pulse` (just that)
+Replace contents with:  
+`default_driver=pulse`
 
 5. Listen & enjoy:  
 `$ ogg123 - < /dev/netcat`

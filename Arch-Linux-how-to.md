@@ -1,6 +1,6 @@
 How to do it in Arch:
 
-* Install some needed packages:
+Install some needed packages:
 
 `$ pacman -S git linux-headers vorbis-tools`
 

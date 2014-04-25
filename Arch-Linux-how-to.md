@@ -1,4 +1,7 @@
-How to do it in Arch:
+# AUR
+Netcat - Cycles Per Instruction is available from the AUR: https://aur.archlinux.org/packages/netcat-cpi-git/
+
+# Installing manually
 
 1. Install some needed packages:  
 `$ sudo pacman -S git linux-headers vorbis-tools`  

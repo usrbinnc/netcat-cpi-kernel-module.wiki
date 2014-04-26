@@ -45,3 +45,31 @@ Now the whole world can hear you, e.g.:
 ``` sh
 $ mplayer -cache 2000 -playlist http://netcat.co/radio/netcat.m3u
 ```
+
+---
+
+**NOTE**: This isn't complete if you like to mix up the ogg and the mp3 (officially not supported by xiph, but listeners often don't do well with ogg, especially if running Windoze). To deal with that:
+
+You'll need to add some software:
+``` sh
+$ sudo apt-get update && sudo apt-get -y install madplay lame
+```
+
+Add this to your to your ~/netcat.xml:
+``` xml
+<reencode>
+    <enable>1</enable>
+    <encdec>
+        <format>MP3</format>
+        <match>.mp3</match>
+        <decode>madplay -b 16 -R 44100 -S -o raw:- "@T@"</decode>
+        <encode>lame --preset cbr 128 -r -s 44.1 --bitwidth 16 - -</encode>
+    </encdec>
+    <encdec>
+        <format>VORBIS</format>
+        <match>.ogg</match>
+        <decode>oggdec -R -b 16 -e 0 -s 1 -o - "@T@"</decode>
+        <encode>oggenc -r -B 16 -C 2 -R 44100 --raw-endianness 0 -q 1.5 -t "@M@" -</encode>
+    </encdec>
+</reencode>
+```

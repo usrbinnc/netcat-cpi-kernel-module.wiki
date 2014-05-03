@@ -21,3 +21,6 @@ write:
 
 5. Listen & enjoy:  
 `$ ogg123 - < /dev/netcat`
+
+INT_MAX: [ROT13] Sbe rira zber sha, naq fbzr irel avpr ivfhnyf, hfr:
+`sscynl - < /qri/argpng`

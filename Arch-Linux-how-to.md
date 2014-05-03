@@ -22,6 +22,8 @@ write:
 5. Listen & enjoy:  
 `$ ogg123 - < /dev/netcat`
 
-2147483647. [ROT13] Sbe rira zber sha, naq fbzr irel avpr ivfhnyf, hfr:  
+2147483647. [ROT13]  
+Sbe rira zber sha, naq fbzr irel avpr ivfhnyf, hfr:  
 `$ fhqb cnpzna -F sszcrt`  
-`$ sscynl - < /qri/argpng`
+`$ sscynl - < /qri/argpng`  
+Cerff S gb tb shyyfperra... :-)

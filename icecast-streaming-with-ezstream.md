@@ -28,7 +28,7 @@ Next, you'll need a config file, let's say ~/netcat.xml:
     <svrinfourl>http://netcat.co</svrinfourl>
     <svrinfogenre>geek</svrinfogenre>
     <svrinfodescription>nevermind the CD/DVDs, here's kernel modules!</svrinfodescription>
-    <!-- the following taken from mplayer. not sure it's right -->
+    <!-- the following taken from mplayer. not sure if it's right -->
     <svrinfobitrate>104.8</svrinfobitrate>
     <svrinfochannels>2</svrinfochannels>
     <svrinfosamplerate>22050</svrinfosamplerate>
